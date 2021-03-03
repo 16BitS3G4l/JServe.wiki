@@ -53,3 +53,4 @@ public class EventHandlerForInsertingJavascript implements EventHandler {
     }
 }
 ```
+Now, you can distribute your JServe-ready middleware.
